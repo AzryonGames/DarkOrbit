@@ -1,0 +1,176 @@
+{
+  "version": "2.0.0",
+  "project": "Dark Orbit: Beyond the Unknown",
+  "directories": {
+    "spaceships": "/assets/spaceships/",
+    "aliens": "/assets/aliens/",
+    "planets": "/assets/planets/",
+    "environments": "/assets/environments/",
+    "textures": "/assets/textures/",
+    "effects": "/assets/effects/"
+  },
+  "assets": [
+    {
+      "id": "vanguard_ix",
+      "path": "/assets/spaceships/vanguard_ix.glb",
+      "format": "glb",
+      "category": "spaceships",
+      "priority": "core",
+      "animations": ["Idle"],
+      "description": "Main player exploration spacecraft with beveled graphite/titanium fuselage, spinning engine turbines, optical canopy, and cockpit console."
+    },
+    {
+      "id": "vesperid_interceptor",
+      "path": "/assets/spaceships/vesperid_interceptor.glb",
+      "format": "glb",
+      "category": "spaceships",
+      "priority": "core",
+      "animations": ["Idle", "Attack"],
+      "description": "Hostile alien crescent-wing interceptor craft with animated wing blade and core orb."
+    },
+    {
+      "id": "skitterer",
+      "path": "/assets/aliens/skitterer.glb",
+      "format": "glb",
+      "category": "aliens",
+      "priority": "core",
+      "animations": ["Idle", "Attack"],
+      "description": "Six-legged chitin ground creature with articulated leg gait and mandible lunge."
+    },
+    {
+      "id": "manta_wraith",
+      "path": "/assets/aliens/manta_wraith.glb",
+      "format": "glb",
+      "category": "aliens",
+      "priority": "core",
+      "animations": ["Idle", "Attack"],
+      "description": "Flying deep-space nebula organism with flapping dark-olive membrane wings."
+    },
+    {
+      "id": "obsidian_sentinel",
+      "path": "/assets/aliens/obsidian_sentinel.glb",
+      "format": "glb",
+      "category": "aliens",
+      "priority": "mission",
+      "animations": ["Idle", "Attack"],
+      "description": "Tall intelligent alien warrior armed with a bronze-chitin plasma lance."
+    },
+    {
+      "id": "goliath_stalker",
+      "path": "/assets/aliens/goliath_stalker.glb",
+      "format": "glb",
+      "category": "aliens",
+      "priority": "mission",
+      "animations": ["Idle", "Attack"],
+      "description": "Heavy quadruped rocky-carapace predator."
+    },
+    {
+      "id": "abyssal_leviathan",
+      "path": "/assets/aliens/abyssal_leviathan.glb",
+      "format": "glb",
+      "category": "aliens",
+      "priority": "mission",
+      "animations": ["Idle", "Attack"],
+      "description": "Colossal multi-segmented alien boss with articulated mandibles, undulating tail, and thoracic core."
+    },
+    {
+      "id": "station_ix",
+      "path": "/assets/environments/station_ix.glb",
+      "format": "glb",
+      "category": "environments",
+      "priority": "mission",
+      "animations": ["Rotate"],
+      "description": "Abandoned orbital research station with rotating habitation ring and solar trusses."
+    },
+    {
+      "id": "asteroid_boulder",
+      "path": "/assets/environments/asteroid_boulder.glb",
+      "format": "glb",
+      "category": "environments",
+      "priority": "core",
+      "animations": [],
+      "description": "Displaced basalt asteroid mesh with normal-mapped surface rock."
+    },
+    {
+      "id": "ancient_monolith",
+      "path": "/assets/environments/ancient_monolith.glb",
+      "format": "glb",
+      "category": "environments",
+      "priority": "mission",
+      "animations": ["Resonate"],
+      "description": "Ancient obsidian alien obelisk with rotating amber resonance ring."
+    },
+    {
+      "id": "vespera_albedo",
+      "path": "/assets/planets/vespera_albedo.png",
+      "format": "png",
+      "category": "planets",
+      "priority": "core",
+      "description": "1024x512 equirectangular albedo map for Vespera-IV."
+    },
+    {
+      "id": "vespera_normal",
+      "path": "/assets/planets/vespera_normal.png",
+      "format": "png",
+      "category": "planets",
+      "priority": "core",
+      "description": "1024x512 tangent-space normal map for Vespera-IV."
+    },
+    {
+      "id": "kaelen_albedo",
+      "path": "/assets/planets/kaelen_albedo.png",
+      "format": "png",
+      "category": "planets",
+      "priority": "mission",
+      "description": "1024x512 banded gas giant albedo map for Kaelen-B."
+    },
+    {
+      "id": "kaelen_normal",
+      "path": "/assets/planets/kaelen_normal.png",
+      "format": "png",
+      "category": "planets",
+      "priority": "mission",
+      "description": "1024x512 tangent-space normal map for Kaelen-B."
+    },
+    {
+      "id": "aurelia_albedo",
+      "path": "/assets/planets/aurelia_albedo.png",
+      "format": "png",
+      "category": "planets",
+      "priority": "mission",
+      "description": "1024x512 desert basalt albedo map for Aurelia-B."
+    },
+    {
+      "id": "aurelia_normal",
+      "path": "/assets/planets/aurelia_normal.png",
+      "format": "png",
+      "category": "planets",
+      "priority": "mission",
+      "description": "1024x512 tangent-space normal map for Aurelia-B."
+    },
+    {
+      "id": "hull_albedo",
+      "path": "/assets/textures/hull_albedo.png",
+      "format": "png",
+      "category": "textures",
+      "priority": "core",
+      "description": "512x512 brushed dark titanium hull albedo with panel seams."
+    },
+    {
+      "id": "hull_normal",
+      "path": "/assets/textures/hull_normal.png",
+      "format": "png",
+      "category": "textures",
+      "priority": "core",
+      "description": "512x512 brushed titanium normal map."
+    },
+    {
+      "id": "shockwave_ring",
+      "path": "/assets/effects/shockwave_ring.png",
+      "format": "png",
+      "category": "effects",
+      "priority": "core",
+      "description": "256x256 warm-amber explosion shockwave sprite."
+    }
+  ]
+}

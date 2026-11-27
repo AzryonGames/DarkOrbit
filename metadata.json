@@ -1,0 +1,8 @@
+{
+  "name": "Dark Orbit: Beyond the Unknown",
+  "description": "A cinematic 3D space exploration and combat game featuring planetary launches, deep-space navigation, alien encounters, and planetary expeditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
